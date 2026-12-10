@@ -1,4 +1,16 @@
 [ {
+  "@id" : "https://w3id.org/trace/trov/0.1#AllInputDataIncludedInTROPackage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The TRO package contains all input data used by the computations the TRO describes."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "AllInputDataIncludedInTROPackage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#ArtifactArrangement",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -38,22 +50,10 @@
     "@value" : "ArtifactLocation"
   } ]
 }, {
-  "@id" : "https://w3id.org/trace/trov/0.1#CanDetectInternetAccess",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can detect Internet access during a TRP."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "CanDetectInternetAccess"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
-  } ]
-}, {
   "@id" : "https://w3id.org/trace/trov/0.1#CanEnforceCapabilitiesTechnically",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can enforce all of its declared capabilities through technical means (as opposed to policy-based enforcement)."
+    "@value" : "The TRS can enforce all of its declared capabilities by software or system configuration."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanEnforceCapabilitiesTechnically"
@@ -62,22 +62,10 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
   } ]
 }, {
-  "@id" : "https://w3id.org/trace/trov/0.1#CanEnforceInternetIsolation",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can enforce Internet isolation during a TRP."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "CanEnforceInternetIsolation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
-  } ]
-}, {
   "@id" : "https://w3id.org/trace/trov/0.1#CanEnsureCodeIncludedInTROPackage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can ensure all custom code is included in the TRO package."
+    "@value" : "The TRS can ensure that the TRO package contains all code run by the computations the TRO describes, other than installed software."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanEnsureCodeIncludedInTROPackage"
@@ -89,7 +77,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanEnsureInputDataIncludedInTROPackage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can ensure all input data is included in the TRO package."
+    "@value" : "The TRS can ensure that the TRO package contains all input data used by the computations the TRO describes."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanEnsureInputDataIncludedInTROPackage"
@@ -101,7 +89,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanEnsureInputDataPersistsAfterRun",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can ensure all input data persists after a TRP."
+    "@value" : "The TRS can keep all input data for the computations described by a TRO after they finish."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanEnsureInputDataPersistsAfterRun"
@@ -113,7 +101,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanEnsureOutputDataIncludedInTROPackage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can ensure all output data is included in the TRO package."
+    "@value" : "The TRS can ensure that the TRO package contains all outputs of the computations the TRO describes."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanEnsureOutputDataIncludedInTROPackage"
@@ -125,7 +113,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanExcludeInputs",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can exclude input data from a TRO produced during a TRP."
+    "@value" : "The TRS can exclude input data from a TRO package."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanExcludeInputs"
@@ -137,7 +125,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanExcludeOutputs",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can exclude output data from a TRO produced during a TRP."
+    "@value" : "The TRS can exclude outputs from a TRO package."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanExcludeOutputs"
@@ -149,7 +137,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanIsolateEnvironment",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can prevent access to the host environment during a TRP (e.g., sandbox or container execution)."
+    "@value" : "The TRS can prevent code from accessing anything on the host computer outside the environment it is run in."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanIsolateEnvironment"
@@ -170,22 +158,10 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
   } ]
 }, {
-  "@id" : "https://w3id.org/trace/trov/0.1#CanPreventUserInteractionDuringRun",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can prevent user interaction during a TRP."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "CanPreventUserInteractionDuringRun"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
-  } ]
-}, {
   "@id" : "https://w3id.org/trace/trov/0.1#CanProvideInternetIsolation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can isolate computations from network access during a TRP."
+    "@value" : "The TRS can prevent Internet access during a TRP."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanProvideInternetIsolation"
@@ -197,7 +173,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanRecordInternetAccess",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can record all network accesses made during a TRP."
+    "@value" : "The TRS can record all Internet accesses made during a TRP."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanRecordInternetAccess"
@@ -209,7 +185,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#CanRecordSoftwareEnvironment",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can record a full description of the software environment."
+    "@value" : "The TRS can record a full description of the software environment code is run in."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanRecordSoftwareEnvironment"
@@ -218,28 +194,40 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
   } ]
 }, {
-  "@id" : "https://w3id.org/trace/trov/0.1#CanRequireInputDataExistsBeforeRun",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can require all input data exists prior to a TRP."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "CanRequireInputDataExistsBeforeRun"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
-  } ]
-}, {
   "@id" : "https://w3id.org/trace/trov/0.1#CanRequireInputDataLocalBeforeRun",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRS can require all input data is stored locally prior to a TRP."
+    "@value" : "The TRS can require that all data used by a TRP is present on the TRS before the TRP starts."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "CanRequireInputDataLocalBeforeRun"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#CapabilitiesTechnicallyEnforced",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The conditions claimed for the TRP were enforced by software or system configuration."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "CapabilitiesTechnicallyEnforced"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#CodeIncludedInTROPackage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The TRO package contains all code run by the computations the TRO describes, other than installed software."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "CodeIncludedInTROPackage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
   } ]
 }, {
   "@id" : "https://w3id.org/trace/trov/0.1#CompositionFingerprint",
@@ -251,13 +239,49 @@
     "@value" : "CompositionFingerprint"
   } ]
 }, {
-  "@id" : "https://w3id.org/trace/trov/0.1#IncludesAllInputData",
+  "@id" : "https://w3id.org/trace/trov/0.1#EnvironmentIsolation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRO composition includes all input data employed in creating the TRO."
+    "@value" : "The code could not access anything on the host computer outside the environment it was run in."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "IncludesAllInputData"
+    "@value" : "EnvironmentIsolation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#IdentifiesAllInputData",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The TRO identifies all input data used by the computations it describes."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "IdentifiesAllInputData"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#InputDataPersistedAfterRun",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The TRS kept all input data for the computations described by the TRO after they finished."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "InputDataPersistedAfterRun"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#InputsExcluded",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Some input data used by the computations the TRO describes was excluded from the TRO package."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "InputsExcluded"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
@@ -266,7 +290,7 @@
   "@id" : "https://w3id.org/trace/trov/0.1#InternetAccessRecording",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "All network accesses during the TRP were recorded."
+    "@value" : "All Internet accesses during the TRP were recorded."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "InternetAccessRecording"
@@ -278,10 +302,58 @@
   "@id" : "https://w3id.org/trace/trov/0.1#InternetIsolation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TRP was conducted without network access."
+    "@value" : "The TRP was conducted without Internet access."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "InternetIsolation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#NonInteractiveExecution",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The TRP was conducted without author intervention."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "NonInteractiveExecution"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#OutputDataIncludedInTROPackage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The TRO package contains all outputs of the computations the TRO describes."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "OutputDataIncludedInTROPackage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#OutputsExcluded",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Some outputs of the computations the TRO describes were excluded from the TRO package."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "OutputsExcluded"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#RequiredInputDataLocalBeforeRun",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "All data used by the TRP was present on the TRS before the TRP started."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "RequiredInputDataLocalBeforeRun"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
@@ -294,6 +366,18 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "ResearchArtifact"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A full description of the software environment the code was run in was recorded."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "SoftwareEnvironmentRecorded"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
   } ]
 }, {
   "@id" : "https://w3id.org/trace/trov/0.1#TREAttribute",
@@ -804,6 +888,12 @@
   "@id" : "https://w3id.org/trace/trov/0.1/",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "For a numbered release of TROV, the trov.ttl published through w3id should be considered accurate, though not a complete description of the vocabulary. For a development version, marked draft in owl:versionInfo, trov.ttl should not be considered complete, and it may contradict what tro-checks expects and what the Specification says for that version; there, the expectations enforced by tro-checks are authoritative."
+  }, {
+    "@language" : "en",
+    "@value" : "Like any RDF vocabulary, this file makes only positive statements about the terms it describes. It cannot say (using RDF) that no other terms belong to the TROV namespace, nor that the properties it gives a term are all of that term's properties. So it cannot by itself determine whether a document uses TROV terms correctly. That gap is why validation languages such as SHACL exist, and why TRACE has tro-checks (https://github.com/transparency-certified/tro-checks), which will use SHACL among its methods for checks that cannot be made from this file. For what the terms mean, see the TRACE Specification (https://transparency-certified.github.io/trace-specification/)."
+  }, {
     "@language" : "en",
     "@value" : "Vocabulary for describing Transparent Research Objects (TROs), the systems that produce them, and the transparency conditions under which they were created."
   } ],

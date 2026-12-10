@@ -8,7 +8,9 @@
 
 <https://w3id.org/trace/trov/0.1/> rdf:type owl:Ontology ;
                                     owl:versionIRI <https://w3id.org/trace/trov/0.1/> ;
-                                    rdfs:comment "Vocabulary for describing Transparent Research Objects (TROs), the systems that produce them, and the transparency conditions under which they were created."@en ;
+                                    rdfs:comment "For a numbered release of TROV, the trov.ttl published through w3id should be considered accurate, though not a complete description of the vocabulary. For a development version, marked draft in owl:versionInfo, trov.ttl should not be considered complete, and it may contradict what tro-checks expects and what the Specification says for that version; there, the expectations enforced by tro-checks are authoritative."@en ,
+                                                 "Like any RDF vocabulary, this file makes only positive statements about the terms it describes. It cannot say (using RDF) that no other terms belong to the TROV namespace, nor that the properties it gives a term are all of that term's properties. So it cannot by itself determine whether a document uses TROV terms correctly. That gap is why validation languages such as SHACL exist, and why TRACE has tro-checks (https://github.com/transparency-certified/tro-checks), which will use SHACL among its methods for checks that cannot be made from this file. For what the terms mean, see the TRACE Specification (https://transparency-certified.github.io/trace-specification/)."@en ,
+                                                 "Vocabulary for describing Transparent Research Objects (TROs), the systems that produce them, and the transparency conditions under which they were created."@en ;
                                     rdfs:label "Transparent Research Object Vocabulary"@en ;
                                     owl:versionInfo "Version 0.1 (draft)" .
 
@@ -224,6 +226,13 @@
 #    Classes
 #################################################################
 
+###  https://w3id.org/trace/trov/0.1#AllInputDataIncludedInTROPackage
+<https://w3id.org/trace/trov/0.1#AllInputDataIncludedInTROPackage> rdf:type owl:Class ;
+                                                                   rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
+                                                                   rdfs:comment "The TRO package contains all input data used by the computations the TRO describes." ;
+                                                                   rdfs:label "AllInputDataIncludedInTROPackage" .
+
+
 ###  https://w3id.org/trace/trov/0.1#ArtifactArrangement
 <https://w3id.org/trace/trov/0.1#ArtifactArrangement> rdf:type owl:Class ;
                                                       rdfs:comment "A named collection of artifact locations. Arrangements are linked to performances as inputs or outputs." ;
@@ -249,73 +258,59 @@
                                                    rdfs:label "ArtifactLocation" .
 
 
-###  https://w3id.org/trace/trov/0.1#CanDetectInternetAccess
-<https://w3id.org/trace/trov/0.1#CanDetectInternetAccess> rdf:type owl:Class ;
-                                                          rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                          rdfs:comment "The TRS can detect Internet access during a TRP." ;
-                                                          rdfs:label "CanDetectInternetAccess" .
-
-
 ###  https://w3id.org/trace/trov/0.1#CanEnforceCapabilitiesTechnically
 <https://w3id.org/trace/trov/0.1#CanEnforceCapabilitiesTechnically> rdf:type owl:Class ;
                                                                     rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                    rdfs:comment "The TRS can enforce all of its declared capabilities through technical means (as opposed to policy-based enforcement)." ;
+                                                                    rdfs:comment "The TRS can enforce all of its declared capabilities by software or system configuration." ;
                                                                     rdfs:label "CanEnforceCapabilitiesTechnically" .
-
-
-###  https://w3id.org/trace/trov/0.1#CanEnforceInternetIsolation
-<https://w3id.org/trace/trov/0.1#CanEnforceInternetIsolation> rdf:type owl:Class ;
-                                                              rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                              rdfs:comment "The TRS can enforce Internet isolation during a TRP." ;
-                                                              rdfs:label "CanEnforceInternetIsolation" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanEnsureCodeIncludedInTROPackage
 <https://w3id.org/trace/trov/0.1#CanEnsureCodeIncludedInTROPackage> rdf:type owl:Class ;
                                                                     rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                    rdfs:comment "The TRS can ensure all custom code is included in the TRO package." ;
+                                                                    rdfs:comment "The TRS can ensure that the TRO package contains all code run by the computations the TRO describes, other than installed software." ;
                                                                     rdfs:label "CanEnsureCodeIncludedInTROPackage" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanEnsureInputDataIncludedInTROPackage
 <https://w3id.org/trace/trov/0.1#CanEnsureInputDataIncludedInTROPackage> rdf:type owl:Class ;
                                                                          rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                         rdfs:comment "The TRS can ensure all input data is included in the TRO package." ;
+                                                                         rdfs:comment "The TRS can ensure that the TRO package contains all input data used by the computations the TRO describes." ;
                                                                          rdfs:label "CanEnsureInputDataIncludedInTROPackage" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanEnsureInputDataPersistsAfterRun
 <https://w3id.org/trace/trov/0.1#CanEnsureInputDataPersistsAfterRun> rdf:type owl:Class ;
                                                                      rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                     rdfs:comment "The TRS can ensure all input data persists after a TRP." ;
+                                                                     rdfs:comment "The TRS can keep all input data for the computations described by a TRO after they finish." ;
                                                                      rdfs:label "CanEnsureInputDataPersistsAfterRun" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanEnsureOutputDataIncludedInTROPackage
 <https://w3id.org/trace/trov/0.1#CanEnsureOutputDataIncludedInTROPackage> rdf:type owl:Class ;
                                                                           rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                          rdfs:comment "The TRS can ensure all output data is included in the TRO package." ;
+                                                                          rdfs:comment "The TRS can ensure that the TRO package contains all outputs of the computations the TRO describes." ;
                                                                           rdfs:label "CanEnsureOutputDataIncludedInTROPackage" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanExcludeInputs
 <https://w3id.org/trace/trov/0.1#CanExcludeInputs> rdf:type owl:Class ;
                                                    rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                   rdfs:comment "The TRS can exclude input data from a TRO produced during a TRP." ;
+                                                   rdfs:comment "The TRS can exclude input data from a TRO package." ;
                                                    rdfs:label "CanExcludeInputs" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanExcludeOutputs
 <https://w3id.org/trace/trov/0.1#CanExcludeOutputs> rdf:type owl:Class ;
                                                     rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                    rdfs:comment "The TRS can exclude output data from a TRO produced during a TRP." ;
+                                                    rdfs:comment "The TRS can exclude outputs from a TRO package." ;
                                                     rdfs:label "CanExcludeOutputs" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanIsolateEnvironment
 <https://w3id.org/trace/trov/0.1#CanIsolateEnvironment> rdf:type owl:Class ;
                                                         rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                        rdfs:comment "The TRS can prevent access to the host environment during a TRP (e.g., sandbox or container execution)." ;
+                                                        rdfs:comment "The TRS can prevent code from accessing anything on the host computer outside the environment it is run in." ;
                                                         rdfs:label "CanIsolateEnvironment" .
 
 
@@ -326,46 +321,46 @@
                                                                rdfs:label "CanPreventAuthorIntervention" .
 
 
-###  https://w3id.org/trace/trov/0.1#CanPreventUserInteractionDuringRun
-<https://w3id.org/trace/trov/0.1#CanPreventUserInteractionDuringRun> rdf:type owl:Class ;
-                                                                     rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                     rdfs:comment "The TRS can prevent user interaction during a TRP." ;
-                                                                     rdfs:label "CanPreventUserInteractionDuringRun" .
-
-
 ###  https://w3id.org/trace/trov/0.1#CanProvideInternetIsolation
 <https://w3id.org/trace/trov/0.1#CanProvideInternetIsolation> rdf:type owl:Class ;
                                                               rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                              rdfs:comment "The TRS can isolate computations from network access during a TRP." ;
+                                                              rdfs:comment "The TRS can prevent Internet access during a TRP." ;
                                                               rdfs:label "CanProvideInternetIsolation" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanRecordInternetAccess
 <https://w3id.org/trace/trov/0.1#CanRecordInternetAccess> rdf:type owl:Class ;
                                                           rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                          rdfs:comment "The TRS can record all network accesses made during a TRP." ;
+                                                          rdfs:comment "The TRS can record all Internet accesses made during a TRP." ;
                                                           rdfs:label "CanRecordInternetAccess" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanRecordSoftwareEnvironment
 <https://w3id.org/trace/trov/0.1#CanRecordSoftwareEnvironment> rdf:type owl:Class ;
                                                                rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                               rdfs:comment "The TRS can record a full description of the software environment." ;
+                                                               rdfs:comment "The TRS can record a full description of the software environment code is run in." ;
                                                                rdfs:label "CanRecordSoftwareEnvironment" .
-
-
-###  https://w3id.org/trace/trov/0.1#CanRequireInputDataExistsBeforeRun
-<https://w3id.org/trace/trov/0.1#CanRequireInputDataExistsBeforeRun> rdf:type owl:Class ;
-                                                                     rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                     rdfs:comment "The TRS can require all input data exists prior to a TRP." ;
-                                                                     rdfs:label "CanRequireInputDataExistsBeforeRun" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CanRequireInputDataLocalBeforeRun
 <https://w3id.org/trace/trov/0.1#CanRequireInputDataLocalBeforeRun> rdf:type owl:Class ;
                                                                     rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRSCapability> ;
-                                                                    rdfs:comment "The TRS can require all input data is stored locally prior to a TRP." ;
+                                                                    rdfs:comment "The TRS can require that all data used by a TRP is present on the TRS before the TRP starts." ;
                                                                     rdfs:label "CanRequireInputDataLocalBeforeRun" .
+
+
+###  https://w3id.org/trace/trov/0.1#CapabilitiesTechnicallyEnforced
+<https://w3id.org/trace/trov/0.1#CapabilitiesTechnicallyEnforced> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRPAttribute> ;
+                                                                  rdfs:comment "The conditions claimed for the TRP were enforced by software or system configuration." ;
+                                                                  rdfs:label "CapabilitiesTechnicallyEnforced" .
+
+
+###  https://w3id.org/trace/trov/0.1#CodeIncludedInTROPackage
+<https://w3id.org/trace/trov/0.1#CodeIncludedInTROPackage> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
+                                                           rdfs:comment "The TRO package contains all code run by the computations the TRO describes, other than installed software." ;
+                                                           rdfs:label "CodeIncludedInTROPackage" .
 
 
 ###  https://w3id.org/trace/trov/0.1#CompositionFingerprint
@@ -374,31 +369,87 @@
                                                          rdfs:label "CompositionFingerprint" .
 
 
-###  https://w3id.org/trace/trov/0.1#IncludesAllInputData
-<https://w3id.org/trace/trov/0.1#IncludesAllInputData> rdf:type owl:Class ;
-                                                       rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
-                                                       rdfs:comment "The TRO composition includes all input data employed in creating the TRO." ;
-                                                       rdfs:label "IncludesAllInputData" .
+###  https://w3id.org/trace/trov/0.1#EnvironmentIsolation
+<https://w3id.org/trace/trov/0.1#EnvironmentIsolation> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRPAttribute> ;
+                                                       rdfs:comment "The code could not access anything on the host computer outside the environment it was run in." ;
+                                                       rdfs:label "EnvironmentIsolation" .
+
+
+###  https://w3id.org/trace/trov/0.1#IdentifiesAllInputData
+<https://w3id.org/trace/trov/0.1#IdentifiesAllInputData> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
+                                                         rdfs:comment "The TRO identifies all input data used by the computations it describes." ;
+                                                         rdfs:label "IdentifiesAllInputData" .
+
+
+###  https://w3id.org/trace/trov/0.1#InputDataPersistedAfterRun
+<https://w3id.org/trace/trov/0.1#InputDataPersistedAfterRun> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
+                                                             rdfs:comment "The TRS kept all input data for the computations described by the TRO after they finished." ;
+                                                             rdfs:label "InputDataPersistedAfterRun" .
+
+
+###  https://w3id.org/trace/trov/0.1#InputsExcluded
+<https://w3id.org/trace/trov/0.1#InputsExcluded> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
+                                                 rdfs:comment "Some input data used by the computations the TRO describes was excluded from the TRO package." ;
+                                                 rdfs:label "InputsExcluded" .
 
 
 ###  https://w3id.org/trace/trov/0.1#InternetAccessRecording
 <https://w3id.org/trace/trov/0.1#InternetAccessRecording> rdf:type owl:Class ;
                                                           rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRPAttribute> ;
-                                                          rdfs:comment "All network accesses during the TRP were recorded." ;
+                                                          rdfs:comment "All Internet accesses during the TRP were recorded." ;
                                                           rdfs:label "InternetAccessRecording" .
 
 
 ###  https://w3id.org/trace/trov/0.1#InternetIsolation
 <https://w3id.org/trace/trov/0.1#InternetIsolation> rdf:type owl:Class ;
                                                     rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRPAttribute> ;
-                                                    rdfs:comment "The TRP was conducted without network access." ;
+                                                    rdfs:comment "The TRP was conducted without Internet access." ;
                                                     rdfs:label "InternetIsolation" .
+
+
+###  https://w3id.org/trace/trov/0.1#NonInteractiveExecution
+<https://w3id.org/trace/trov/0.1#NonInteractiveExecution> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRPAttribute> ;
+                                                          rdfs:comment "The TRP was conducted without author intervention." ;
+                                                          rdfs:label "NonInteractiveExecution" .
+
+
+###  https://w3id.org/trace/trov/0.1#OutputDataIncludedInTROPackage
+<https://w3id.org/trace/trov/0.1#OutputDataIncludedInTROPackage> rdf:type owl:Class ;
+                                                                 rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
+                                                                 rdfs:comment "The TRO package contains all outputs of the computations the TRO describes." ;
+                                                                 rdfs:label "OutputDataIncludedInTROPackage" .
+
+
+###  https://w3id.org/trace/trov/0.1#OutputsExcluded
+<https://w3id.org/trace/trov/0.1#OutputsExcluded> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TROAttribute> ;
+                                                  rdfs:comment "Some outputs of the computations the TRO describes were excluded from the TRO package." ;
+                                                  rdfs:label "OutputsExcluded" .
+
+
+###  https://w3id.org/trace/trov/0.1#RequiredInputDataLocalBeforeRun
+<https://w3id.org/trace/trov/0.1#RequiredInputDataLocalBeforeRun> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRPAttribute> ;
+                                                                  rdfs:comment "All data used by the TRP was present on the TRS before the TRP started." ;
+                                                                  rdfs:label "RequiredInputDataLocalBeforeRun" .
 
 
 ###  https://w3id.org/trace/trov/0.1#ResearchArtifact
 <https://w3id.org/trace/trov/0.1#ResearchArtifact> rdf:type owl:Class ;
                                                    rdfs:comment "A digital object (file, dataset, or bitstream) identified by a content hash." ;
                                                    rdfs:label "ResearchArtifact" .
+
+
+###  https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded
+<https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded> rdf:type owl:Class ;
+                                                              rdfs:subClassOf <https://w3id.org/trace/trov/0.1#TRPAttribute> ;
+                                                              rdfs:comment "A full description of the software environment the code was run in was recorded." ;
+                                                              rdfs:label "SoftwareEnvironmentRecorded" .
 
 
 ###  https://w3id.org/trace/trov/0.1#TREAttribute

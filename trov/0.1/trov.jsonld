@@ -11,6 +11,15 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TROAttribute"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#ArrangementBinding",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Binds an arrangement to a TRP that accessed or contributed to it, optionally at a particular path."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "ArrangementBinding"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#ArtifactArrangement",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -251,6 +260,18 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#GPGSigning",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#SigningMechanism"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Signing with a GPG detached signature."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "GPGSigning"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#IdentifiesAllInputData",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -323,6 +344,15 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#OperatingProcedure",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A procedure a TRS declares, which a TRP can refer to as the procedure it followed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "OperatingProcedure"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#OutputDataIncludedInTROPackage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -366,6 +396,15 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "ResearchArtifact"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#SigningMechanism",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A way of signing a TRO declaration."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "SigningMechanism"
   } ]
 }, {
   "@id" : "https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded",
@@ -413,6 +452,18 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TREAttribute"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#TRPAttributeType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The superclass of the performance attribute types a TRS defines itself. Retained in 0.1 for compatibility with existing TROs. To be removed in 0.2."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "TRPAttributeType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TRPAttribute"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#TRSAttribute",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -435,6 +486,18 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/trace/trov/0.1#TRSAttribute"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#TRSCapabilityType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The superclass of the capability types a TRS defines itself. Retained in 0.1 for compatibility with existing TROs. To be removed in 0.2."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "TRSCapabilityType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TRSCapability"
   } ]
 }, {
   "@id" : "https://w3id.org/trace/trov/0.1#TRSPolicy",
@@ -506,16 +569,43 @@
     "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchElement"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#X509CMSSigning",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#SigningMechanism"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Signing with an X.509/CMS (PKCS #7) signature."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "X509CMSSigning"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#accessedArrangement",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Links a TRP to an arrangement it read from."
+    "@value" : "Links a TRP to a binding of an arrangement it read from."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchPerformance"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "accessedArrangement"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#ArrangementBinding"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#arrangement",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Links a binding to the arrangement it binds."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#ArrangementBinding"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "arrangement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/trace/trov/0.1#ArtifactArrangement"
@@ -536,10 +626,40 @@
     "@id" : "https://w3id.org/trace/trov/0.1#ResearchArtifact"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#boundTo",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Where the arrangement was accessible to the TRP. Relative paths in the arrangement resolve against it."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#ArrangementBinding"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "boundTo"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#command",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The command line the TRP ran, as one string."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchPerformance"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "command"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#contributedToArrangement",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Links a TRP to an arrangement it wrote to."
+    "@value" : "Links a TRP to a binding of an arrangement it wrote to."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchPerformance"
@@ -548,7 +668,7 @@
     "@value" : "contributedToArrangement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/trace/trov/0.1#ArtifactArrangement"
+    "@id" : "https://w3id.org/trace/trov/0.1#ArrangementBinding"
   } ]
 }, {
   "@id" : "https://w3id.org/trace/trov/0.1#createdWith",
@@ -573,6 +693,21 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "customTerm"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#disclaimer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "What the TRS does not claim, as one string."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchSystem"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "disclaimer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
   } ]
 }, {
   "@id" : "https://w3id.org/trace/trov/0.1#endedAtTime",
@@ -695,6 +830,21 @@
     "@id" : "https://w3id.org/trace/trov/0.1#CompositionFingerprint"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#hasOperatingProcedure",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Links a TRS to an operating procedure it declares."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchSystem"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "hasOperatingProcedure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#OperatingProcedure"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#hasPerformance",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -745,6 +895,18 @@
     "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#hashKeyId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A name for the secret key used to compute a keyed hash."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "hashKeyId"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#hashValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -752,6 +914,21 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "hashValue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#limitation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "What the TRS does not enforce or record, one limitation per value."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchSystem"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "limitation"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
@@ -787,6 +964,21 @@
     "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
   } ]
 }, {
+  "@id" : "https://w3id.org/trace/trov/0.1#procedure",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Links a TRP to the operating procedure it followed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TrustedResearchPerformance"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "procedure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#OperatingProcedure"
+  } ]
+}, {
   "@id" : "https://w3id.org/trace/trov/0.1#publicKey",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -800,6 +992,21 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
+  } ]
+}, {
+  "@id" : "https://w3id.org/trace/trov/0.1#signingMechanism",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The mechanism employed to sign the TRO declaration."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#TransparentResearchObject"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "signingMechanism"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/trace/trov/0.1#SigningMechanism"
   } ]
 }, {
   "@id" : "https://w3id.org/trace/trov/0.1#startedAtTime",

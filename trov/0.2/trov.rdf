@@ -1,0 +1,1058 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/trace/trov/0.2/"
+     xml:base="https://w3id.org/trace/trov/0.2/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:trov="https://w3id.org/trace/trov/0.2#">
+    <owl:Ontology rdf:about="https://w3id.org/trace/trov/0.2/">
+        <owl:versionIRI rdf:resource="https://w3id.org/trace/trov/0.2/"/>
+        <rdfs:comment xml:lang="en">For a numbered release of TROV, the trov.ttl published through w3id should be considered accurate, though not a complete description of the vocabulary. For a development version, marked draft in owl:versionInfo, trov.ttl should not be considered complete, and it may contradict what tro-checks expects and what the Specification says for that version; there, the expectations enforced by tro-checks are authoritative.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Like any RDF vocabulary, this file makes only positive statements about the terms it describes. It cannot say (using RDF) that no other terms belong to the TROV namespace, nor that the properties it gives a term are all of that term&apos;s properties. So it cannot by itself determine whether a document uses TROV terms correctly. That gap is why validation languages such as SHACL exist, and why TRACE has tro-checks (https://github.com/transparency-certified/tro-checks), which will use SHACL among its methods for checks that cannot be made from this file. For what the terms mean, see the TRACE Specification (https://transparency-certified.github.io/trace-specification/).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Vocabulary for describing Transparent Research Objects (TROs), the systems that produce them, and the transparency conditions under which they were created.</rdfs:comment>
+        <rdfs:label xml:lang="en">Transparent Research Object Vocabulary</rdfs:label>
+        <owl:versionInfo>Version 0.2 (draft)</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#createdWith -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/trace/trov/0.2#createdWith">
+        <rdfs:comment>Software tool that generated this TRO declaration (optional).</rdfs:comment>
+        <rdfs:label>createdWith</rdfs:label>
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#customTerm -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/trace/trov/0.2#customTerm">
+        <rdfs:comment>Declares a custom term that extends a TROV class.</rdfs:comment>
+        <rdfs:label>customTerm</rdfs:label>
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#accessedArrangement -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#accessedArrangement">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ArrangementBinding"/>
+        <rdfs:comment>Links a TRP to a binding of an arrangement it read from.</rdfs:comment>
+        <rdfs:label>accessedArrangement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#arrangement -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#arrangement">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ArrangementBinding"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactArrangement"/>
+        <rdfs:comment>Links a binding to the arrangement it binds.</rdfs:comment>
+        <rdfs:label>arrangement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#artifact -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#artifact">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactLocation"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ResearchArtifact"/>
+        <rdfs:comment>Links a location to the artifact placed there.</rdfs:comment>
+        <rdfs:label>artifact</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#contributedToArrangement -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#contributedToArrangement">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ArrangementBinding"/>
+        <rdfs:comment>Links a TRP to a binding of an arrangement it wrote to.</rdfs:comment>
+        <rdfs:label>contributedToArrangement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasArrangement -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasArrangement">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactArrangement"/>
+        <rdfs:comment>Links a TRO to an artifact arrangement it describes.</rdfs:comment>
+        <rdfs:label>hasArrangement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasArtifact -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasArtifact">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactComposition"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ResearchArtifact"/>
+        <rdfs:comment>Links a composition to an artifact it contains.</rdfs:comment>
+        <rdfs:label>hasArtifact</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasArtifactLocation -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasArtifactLocation">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactArrangement"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactLocation"/>
+        <rdfs:comment>Links an arrangement to one of its artifact locations.</rdfs:comment>
+        <rdfs:label>hasArtifactLocation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasAttribute">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>Links a TRO to a transparency attribute asserted for it.</rdfs:comment>
+        <rdfs:label>hasAttribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasCapability -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasCapability">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>Links a TRS to a capability it declares.</rdfs:comment>
+        <rdfs:label>hasCapability</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasComposition -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasComposition">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactComposition"/>
+        <rdfs:comment>Links a TRO to the composition of artifacts it describes.</rdfs:comment>
+        <rdfs:label>hasComposition</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasFingerprint -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasFingerprint">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactComposition"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#CompositionFingerprint"/>
+        <rdfs:comment>Links a composition to its fingerprint.</rdfs:comment>
+        <rdfs:label>hasFingerprint</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasOperatingProcedure -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasOperatingProcedure">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#OperatingProcedure"/>
+        <rdfs:comment>Links a TRS to an operating procedure it declares.</rdfs:comment>
+        <rdfs:label>hasOperatingProcedure</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasPerformance -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasPerformance">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:comment>Links a TRO to a TRP it describes.</rdfs:comment>
+        <rdfs:label>hasPerformance</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hasPerformanceAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#hasPerformanceAttribute">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>Links a TRP to a transparency attribute claimed for it.</rdfs:comment>
+        <rdfs:label>hasPerformanceAttribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#procedure -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#procedure">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#OperatingProcedure"/>
+        <rdfs:comment>Links a TRP to the operating procedure it followed.</rdfs:comment>
+        <rdfs:label>procedure</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#signingMechanism -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#signingMechanism">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#SigningMechanism"/>
+        <rdfs:comment>The mechanism employed to sign the TRO declaration.</rdfs:comment>
+        <rdfs:label>signingMechanism</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#wasAssembledBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#wasAssembledBy">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+        <rdfs:comment>Links a TRO to the TRS that produced and signed it.</rdfs:comment>
+        <rdfs:label>wasAssembledBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#wasConductedBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#wasConductedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+        <rdfs:comment>Links a TRP to the TRS that conducted it.</rdfs:comment>
+        <rdfs:label>wasConductedBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#wasTimestampedBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/trace/trov/0.2#wasTimestampedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/trace/trov/0.2#TimeStampingAuthority"/>
+        <rdfs:comment>Links a TRO to a TSA that timestamped the TRS signature.</rdfs:comment>
+        <rdfs:label>wasTimestampedBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#boundTo -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#boundTo">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ArrangementBinding"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>Where the arrangement was accessible to the TRP. Relative paths in the arrangement resolve against it.</rdfs:comment>
+        <rdfs:label>boundTo</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#command -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#command">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>The command line the TRP ran, as one string.</rdfs:comment>
+        <rdfs:label>command</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#disclaimer -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#disclaimer">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>What the TRS does not claim, as one string.</rdfs:comment>
+        <rdfs:label>disclaimer</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#endedAtTime -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#endedAtTime">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>When the performance ended.</rdfs:comment>
+        <rdfs:label>endedAtTime</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hashAlgorithm -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#hashAlgorithm">
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>The algorithm used to compute the hash (e.g. sha256, hmac-sha256).</rdfs:comment>
+        <rdfs:label>hashAlgorithm</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hashKeyId -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#hashKeyId">
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>A name for the secret key used to compute a keyed hash.</rdfs:comment>
+        <rdfs:label>hashKeyId</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#hashValue -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#hashValue">
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>The computed hash value.</rdfs:comment>
+        <rdfs:label>hashValue</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#limitation -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#limitation">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>What the TRS does not enforce or record, one limitation per value.</rdfs:comment>
+        <rdfs:label>limitation</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#mimeType -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#mimeType">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ResearchArtifact"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>The MIME type of an artifact.</rdfs:comment>
+        <rdfs:label>mimeType</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#path -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#path">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactLocation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>The resource path for the artifact within this arrangement.</rdfs:comment>
+        <rdfs:label>path</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#publicKey -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#publicKey">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchSystem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>The TRS&apos;s public key. Required for GPG signing. Not needed for X.509/CMS.</rdfs:comment>
+        <rdfs:label>publicKey</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#startedAtTime -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#startedAtTime">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>When the performance began.</rdfs:comment>
+        <rdfs:label>startedAtTime</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#vocabularyVersion -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/trace/trov/0.2#vocabularyVersion">
+        <rdfs:domain rdf:resource="https://w3id.org/trace/trov/0.2#TransparentResearchObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+        <rdfs:comment>The TROV vocabulary version this declaration conforms to.</rdfs:comment>
+        <rdfs:label>vocabularyVersion</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#AllInputDataIncludedInTROPackage -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#AllInputDataIncludedInTROPackage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>The TRO package contains all input data used by the computations the TRO describes.</rdfs:comment>
+        <rdfs:label>AllInputDataIncludedInTROPackage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#ArrangementBinding -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#ArrangementBinding">
+        <rdfs:comment>Binds an arrangement to a TRP that accessed or contributed to it, optionally at a particular path.</rdfs:comment>
+        <rdfs:label>ArrangementBinding</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#ArtifactArrangement -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#ArtifactArrangement">
+        <rdfs:comment>A named collection of artifact locations. Arrangements are linked to performances as inputs or outputs.</rdfs:comment>
+        <rdfs:label>ArtifactArrangement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#ArtifactCollection -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#ArtifactCollection">
+        <rdfs:comment>Base class for collections of one or more artifacts.</rdfs:comment>
+        <rdfs:label>ArtifactCollection</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#ArtifactComposition -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#ArtifactComposition">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#ArtifactCollection"/>
+        <rdfs:comment>The set of all digital artifacts described by a TRO, identified by a composition fingerprint.</rdfs:comment>
+        <rdfs:label>ArtifactComposition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#ArtifactLocation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#ArtifactLocation">
+        <rdfs:comment>The placement of a specific artifact within an arrangement. Links one artifact to one resource path.</rdfs:comment>
+        <rdfs:label>ArtifactLocation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanEnforceCapabilitiesTechnically -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanEnforceCapabilitiesTechnically">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can enforce all of its declared capabilities by software or system configuration.</rdfs:comment>
+        <rdfs:label>CanEnforceCapabilitiesTechnically</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanEnsureCodeIncludedInTROPackage -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanEnsureCodeIncludedInTROPackage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can ensure that the TRO package contains all code run by the computations the TRO describes, other than installed software.</rdfs:comment>
+        <rdfs:label>CanEnsureCodeIncludedInTROPackage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanEnsureInputDataIncludedInTROPackage -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanEnsureInputDataIncludedInTROPackage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can ensure that the TRO package contains all input data used by the computations the TRO describes.</rdfs:comment>
+        <rdfs:label>CanEnsureInputDataIncludedInTROPackage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanEnsureInputDataPersistsAfterRun -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanEnsureInputDataPersistsAfterRun">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can keep all input data for the computations described by a TRO after they finish.</rdfs:comment>
+        <rdfs:label>CanEnsureInputDataPersistsAfterRun</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanEnsureOutputDataIncludedInTROPackage -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanEnsureOutputDataIncludedInTROPackage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can ensure that the TRO package contains all outputs of the computations the TRO describes.</rdfs:comment>
+        <rdfs:label>CanEnsureOutputDataIncludedInTROPackage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanExcludeInputs -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanExcludeInputs">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can exclude input data from a TRO package.</rdfs:comment>
+        <rdfs:label>CanExcludeInputs</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanExcludeOutputs -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanExcludeOutputs">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can exclude outputs from a TRO package.</rdfs:comment>
+        <rdfs:label>CanExcludeOutputs</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanIsolateEnvironment -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanIsolateEnvironment">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can prevent code from accessing anything on the host computer outside the environment it is run in.</rdfs:comment>
+        <rdfs:label>CanIsolateEnvironment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanPreventAuthorIntervention -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanPreventAuthorIntervention">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can prevent author intervention during a TRP (e.g., fully automated execution).</rdfs:comment>
+        <rdfs:label>CanPreventAuthorIntervention</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanProvideInternetIsolation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanProvideInternetIsolation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can prevent Internet access during a TRP.</rdfs:comment>
+        <rdfs:label>CanProvideInternetIsolation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanRecordInternetAccess -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanRecordInternetAccess">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can record all Internet accesses made during a TRP.</rdfs:comment>
+        <rdfs:label>CanRecordInternetAccess</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanRecordSoftwareEnvironment -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanRecordSoftwareEnvironment">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can record a full description of the software environment code is run in.</rdfs:comment>
+        <rdfs:label>CanRecordSoftwareEnvironment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CanRequireInputDataLocalBeforeRun -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CanRequireInputDataLocalBeforeRun">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The TRS can require that all data used by a TRP is present on the TRS before the TRP starts.</rdfs:comment>
+        <rdfs:label>CanRequireInputDataLocalBeforeRun</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CapabilitiesTechnicallyEnforced -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CapabilitiesTechnicallyEnforced">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>The conditions claimed for the TRP were enforced by software or system configuration.</rdfs:comment>
+        <rdfs:label>CapabilitiesTechnicallyEnforced</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CodeIncludedInTROPackage -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CodeIncludedInTROPackage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>The TRO package contains all code run by the computations the TRO describes, other than installed software.</rdfs:comment>
+        <rdfs:label>CodeIncludedInTROPackage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#CompositionFingerprint -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#CompositionFingerprint">
+        <rdfs:comment>A hash computed over the sorted hashes of all artifacts in a composition.</rdfs:comment>
+        <rdfs:label>CompositionFingerprint</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#EnvironmentIsolation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#EnvironmentIsolation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>The code could not access anything on the host computer outside the environment it was run in.</rdfs:comment>
+        <rdfs:label>EnvironmentIsolation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#IdentifiesAllInputData -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#IdentifiesAllInputData">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>The TRO identifies all input data used by the computations it describes.</rdfs:comment>
+        <rdfs:label>IdentifiesAllInputData</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#InputDataPersistedAfterRun -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#InputDataPersistedAfterRun">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>The TRS kept all input data for the computations described by the TRO after they finished.</rdfs:comment>
+        <rdfs:label>InputDataPersistedAfterRun</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#InputsExcluded -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#InputsExcluded">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>Some input data used by the computations the TRO describes was excluded from the TRO package.</rdfs:comment>
+        <rdfs:label>InputsExcluded</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#InternetAccessRecording -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#InternetAccessRecording">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>All Internet accesses during the TRP were recorded.</rdfs:comment>
+        <rdfs:label>InternetAccessRecording</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#InternetIsolation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#InternetIsolation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>The TRP was conducted without Internet access.</rdfs:comment>
+        <rdfs:label>InternetIsolation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#NonInteractiveExecution -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#NonInteractiveExecution">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>The TRP was conducted without author intervention.</rdfs:comment>
+        <rdfs:label>NonInteractiveExecution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#OperatingProcedure -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#OperatingProcedure">
+        <rdfs:comment>A procedure a TRS declares, which a TRP can refer to as the procedure it followed.</rdfs:comment>
+        <rdfs:label>OperatingProcedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#OutputDataIncludedInTROPackage -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#OutputDataIncludedInTROPackage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>The TRO package contains all outputs of the computations the TRO describes.</rdfs:comment>
+        <rdfs:label>OutputDataIncludedInTROPackage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#OutputsExcluded -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#OutputsExcluded">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TROAttribute"/>
+        <rdfs:comment>Some outputs of the computations the TRO describes were excluded from the TRO package.</rdfs:comment>
+        <rdfs:label>OutputsExcluded</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#RequiredInputDataLocalBeforeRun -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#RequiredInputDataLocalBeforeRun">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>All data used by the TRP was present on the TRS before the TRP started.</rdfs:comment>
+        <rdfs:label>RequiredInputDataLocalBeforeRun</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#ResearchArtifact -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#ResearchArtifact">
+        <rdfs:comment>A digital object (file, dataset, or bitstream) identified by a content hash.</rdfs:comment>
+        <rdfs:label>ResearchArtifact</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#SigningMechanism -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#SigningMechanism">
+        <rdfs:comment>A way of signing a TRO declaration.</rdfs:comment>
+        <rdfs:label>SigningMechanism</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#SoftwareEnvironmentRecorded -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#SoftwareEnvironmentRecorded">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>A full description of the software environment the code was run in was recorded.</rdfs:comment>
+        <rdfs:label>SoftwareEnvironmentRecorded</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TREAttribute -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TREAttribute">
+        <rdfs:comment>Base class for attributes of a TRS, TRP, or TRO.</rdfs:comment>
+        <rdfs:label>TREAttribute</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TROAttribute -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TROAttribute">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TREAttribute"/>
+        <rdfs:comment>A transparency claim about a TRO as a whole, warranted by attributes of its constituent TRPs.</rdfs:comment>
+        <rdfs:label>TROAttribute</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TRPAttribute -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TRPAttribute">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TREAttribute"/>
+        <rdfs:comment>A transparency claim about the conditions under which a specific TRP was conducted.</rdfs:comment>
+        <rdfs:label>TRPAttribute</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TRPAttributeType -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TRPAttributeType">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRPAttribute"/>
+        <rdfs:comment>The superclass of the performance attribute types a TRS defines itself. Retained in 0.2 for compatibility with existing TROs. To be removed in 0.3.</rdfs:comment>
+        <rdfs:label>TRPAttributeType</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TRSAttribute -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TRSAttribute">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TREAttribute"/>
+        <rdfs:comment>An attribute of a TRS.</rdfs:comment>
+        <rdfs:label>TRSAttribute</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TRSCapability -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TRSCapability">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSAttribute"/>
+        <rdfs:comment>A declared ability of a TRS to enforce a specific transparency condition.</rdfs:comment>
+        <rdfs:label>TRSCapability</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TRSCapabilityType -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TRSCapabilityType">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>The superclass of the capability types a TRS defines itself. Retained in 0.2 for compatibility with existing TROs. To be removed in 0.3.</rdfs:comment>
+        <rdfs:label>TRSCapabilityType</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TRSPolicy -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TRSPolicy">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TRSCapability"/>
+        <rdfs:comment>A TRS-level assertion about a capability. Under redesign — see TROV vocabulary documentation.</rdfs:comment>
+        <rdfs:label>TRSPolicy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TimeStampingAuthority -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TimeStampingAuthority">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchElement"/>
+        <rdfs:comment>An RFC 3161 timestamping authority trusted by a TRS.</rdfs:comment>
+        <rdfs:label>TimeStampingAuthority</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TransparentResearchObject -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TransparentResearchObject">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchElement"/>
+        <rdfs:comment>A set of research artifacts produced by one or more TRPs and signed by the assembling TRS.</rdfs:comment>
+        <rdfs:label>TransparentResearchObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TrustedResearchElement -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TrustedResearchElement">
+        <rdfs:comment>Common base class for TRSs, TRPs, and TROs.</rdfs:comment>
+        <rdfs:label>TrustedResearchElement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TrustedResearchPerformance -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TrustedResearchPerformance">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchElement"/>
+        <rdfs:comment>A supervised unit of work conducted by a TRS. The centerpiece of the TRACE conceptual model.</rdfs:comment>
+        <rdfs:label>TrustedResearchPerformance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#TrustedResearchSystem -->
+
+
+    <owl:Class rdf:about="https://w3id.org/trace/trov/0.2#TrustedResearchSystem">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/trace/trov/0.2#TrustedResearchElement"/>
+        <rdfs:comment>A system that performs TRPs and assembles TROs.</rdfs:comment>
+        <rdfs:label>TrustedResearchSystem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#GPGSigning -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/trace/trov/0.2#GPGSigning">
+        <rdf:type rdf:resource="https://w3id.org/trace/trov/0.2#SigningMechanism"/>
+        <rdfs:comment>Signing with a GPG detached signature.</rdfs:comment>
+        <rdfs:label>GPGSigning</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/trace/trov/0.2#X509CMSSigning -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/trace/trov/0.2#X509CMSSigning">
+        <rdf:type rdf:resource="https://w3id.org/trace/trov/0.2#SigningMechanism"/>
+        <rdfs:comment>Signing with an X.509/CMS (PKCS #7) signature.</rdfs:comment>
+        <rdfs:label>X509CMSSigning</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description rdf:about="https://w3id.org/trace/trov/0.2#hash">
+        <rdfs:comment>One or more hashes of an artifact&apos;s contents or of a composition&apos;s sorted artifact hash values.</rdfs:comment>
+        <rdfs:label>hash</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/trace/trov/0.2#warrantedBy">
+        <rdfs:comment>Links a transparency attribute to the capability or attribute that warrants it.</rdfs:comment>
+        <rdfs:label>warrantedBy</rdfs:label>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+

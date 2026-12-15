@@ -8,6 +8,10 @@ This section provides details for each class and property defined by Transparent
             title="https://w3id.org/trace/trov/0.1#AllInputDataIncludedInTROPackage">AllInputDataIncludedInTROPackage</a>
       </li>
       <li>
+         <a href="#https://w3id.org/trace/trov/0.1#ArrangementBinding"
+            title="https://w3id.org/trace/trov/0.1#ArrangementBinding">ArrangementBinding</a>
+      </li>
+      <li>
          <a href="#https://w3id.org/trace/trov/0.1#ArtifactArrangement"
             title="https://w3id.org/trace/trov/0.1#ArtifactArrangement">ArtifactArrangement</a>
       </li>
@@ -113,6 +117,10 @@ This section provides details for each class and property defined by Transparent
             title="https://w3id.org/trace/trov/0.1#NonInteractiveExecution">NonInteractiveExecution</a>
       </li>
       <li>
+         <a href="#https://w3id.org/trace/trov/0.1#OperatingProcedure"
+            title="https://w3id.org/trace/trov/0.1#OperatingProcedure">OperatingProcedure</a>
+      </li>
+      <li>
          <a href="#https://w3id.org/trace/trov/0.1#OutputDataIncludedInTROPackage"
             title="https://w3id.org/trace/trov/0.1#OutputDataIncludedInTROPackage">OutputDataIncludedInTROPackage</a>
       </li>
@@ -125,6 +133,9 @@ This section provides details for each class and property defined by Transparent
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#ResearchArtifact" title="https://w3id.org/trace/trov/0.1#ResearchArtifact">ResearchArtifact</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#SigningMechanism" title="https://w3id.org/trace/trov/0.1#SigningMechanism">SigningMechanism</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded"
@@ -148,10 +159,18 @@ This section provides details for each class and property defined by Transparent
          <a href="#https://w3id.org/trace/trov/0.1#TRPAttribute" title="https://w3id.org/trace/trov/0.1#TRPAttribute">TRPAttribute</a>
       </li>
       <li>
+         <a href="#https://w3id.org/trace/trov/0.1#TRPAttributeType"
+            title="https://w3id.org/trace/trov/0.1#TRPAttributeType">TRPAttributeType</a>
+      </li>
+      <li>
          <a href="#https://w3id.org/trace/trov/0.1#TRSAttribute" title="https://w3id.org/trace/trov/0.1#TRSAttribute">TRSAttribute</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#TRSCapability" title="https://w3id.org/trace/trov/0.1#TRSCapability">TRSCapability</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#TRSCapabilityType"
+            title="https://w3id.org/trace/trov/0.1#TRSCapabilityType">TRSCapabilityType</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#TRSPolicy" title="https://w3id.org/trace/trov/0.1#TRSPolicy">TRSPolicy</a>
@@ -187,6 +206,33 @@ This section provides details for each class and property defined by Transparent
          </dd>
       </dl>
    </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#ArrangementBinding">
+      <h3>ArrangementBinding<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#ArrangementBinding</p>
+      <div class="comment">
+         <span class="markdown">Binds an arrangement to a TRP that accessed or contributed to it, optionally at a particular path.</span>
+      </div>
+      <dl class="description">
+         <dt>is in domain of</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#arrangement" title="https://w3id.org/trace/trov/0.1#arrangement">arrangement</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#boundTo" title="https://w3id.org/trace/trov/0.1#boundTo">boundTo</a>
+            <sup class="type-dp" title="data property">dp</sup>
+         </dd>
+         <dt>is in range of</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#accessedArrangement"
+               title="https://w3id.org/trace/trov/0.1#accessedArrangement">accessedArrangement</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#contributedToArrangement"
+               title="https://w3id.org/trace/trov/0.1#contributedToArrangement">contributedToArrangement</a>
+            <sup class="type-op" title="object property">op</sup>
+         </dd>
+      </dl>
+   </div>
    <div class="entity" id="https://w3id.org/trace/trov/0.1#ArtifactArrangement">
       <h3>ArtifactArrangement<sup class="type-c" title="class">c</sup>
          <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
@@ -206,10 +252,7 @@ This section provides details for each class and property defined by Transparent
          </dd>
          <dt>is in range of</dt>
          <dd>
-            <a href="#https://w3id.org/trace/trov/0.1#accessedArrangement"
-               title="https://w3id.org/trace/trov/0.1#accessedArrangement">accessedArrangement</a>
-            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#contributedToArrangement"
-               title="https://w3id.org/trace/trov/0.1#contributedToArrangement">contributedToArrangement</a>
+            <a href="#https://w3id.org/trace/trov/0.1#arrangement" title="https://w3id.org/trace/trov/0.1#arrangement">arrangement</a>
             <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#hasArrangement" title="https://w3id.org/trace/trov/0.1#hasArrangement">hasArrangement</a>
             <sup class="type-op" title="object property">op</sup>
          </dd>
@@ -703,6 +746,26 @@ This section provides details for each class and property defined by Transparent
          </dd>
       </dl>
    </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#OperatingProcedure">
+      <h3>OperatingProcedure<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#OperatingProcedure</p>
+      <div class="comment">
+         <span class="markdown">A procedure a TRS declares, which a TRP can refer to as the procedure it followed.</span>
+      </div>
+      <dl class="description">
+         <dt>is in range of</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#hasOperatingProcedure"
+               title="https://w3id.org/trace/trov/0.1#hasOperatingProcedure">hasOperatingProcedure</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#procedure" title="https://w3id.org/trace/trov/0.1#procedure">procedure</a>
+            <sup class="type-op" title="object property">op</sup>
+         </dd>
+      </dl>
+   </div>
    <div class="entity" id="https://w3id.org/trace/trov/0.1#OutputDataIncludedInTROPackage">
       <h3>OutputDataIncludedInTROPackage<sup class="type-c" title="class">c</sup>
          <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
@@ -781,6 +844,30 @@ This section provides details for each class and property defined by Transparent
          </dd>
       </dl>
    </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#SigningMechanism">
+      <h3>SigningMechanism<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#SigningMechanism</p>
+      <div class="comment">
+         <span class="markdown">A way of signing a TRO declaration.</span>
+      </div>
+      <dl class="description">
+         <dt>is in range of</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#signingMechanism" title="https://w3id.org/trace/trov/0.1#signingMechanism">signingMechanism</a>
+            <sup class="type-op" title="object property">op</sup>
+         </dd>
+         <dt>has members</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#GPGSigning" title="https://w3id.org/trace/trov/0.1#GPGSigning">GPGSigning</a>
+            <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://w3id.org/trace/trov/0.1#X509CMSSigning" title="https://w3id.org/trace/trov/0.1#X509CMSSigning">X509CMSSigning</a>
+            <sup class="type-ni" title="named individual">ni</sup>
+         </dd>
+      </dl>
+   </div>
    <div class="entity" id="https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded">
       <h3>SoftwareEnvironmentRecorded<sup class="type-c" title="class">c</sup>
          <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
@@ -848,6 +935,7 @@ This section provides details for each class and property defined by Transparent
             <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#hasAttribute" title="https://w3id.org/trace/trov/0.1#hasAttribute">hasAttribute</a>
             <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#hasComposition" title="https://w3id.org/trace/trov/0.1#hasComposition">hasComposition</a>
             <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#hasPerformance" title="https://w3id.org/trace/trov/0.1#hasPerformance">hasPerformance</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#signingMechanism" title="https://w3id.org/trace/trov/0.1#signingMechanism">signingMechanism</a>
             <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#vocabularyVersion"
                title="https://w3id.org/trace/trov/0.1#vocabularyVersion">vocabularyVersion</a>
             <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/trace/trov/0.1#wasAssembledBy" title="https://w3id.org/trace/trov/0.1#wasAssembledBy">wasAssembledBy</a>
@@ -947,6 +1035,8 @@ This section provides details for each class and property defined by Transparent
                title="https://w3id.org/trace/trov/0.1#RequiredInputDataLocalBeforeRun">RequiredInputDataLocalBeforeRun</a>
             <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded"
                title="https://w3id.org/trace/trov/0.1#SoftwareEnvironmentRecorded">SoftwareEnvironmentRecorded</a>
+            <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/trace/trov/0.1#TRPAttributeType"
+               title="https://w3id.org/trace/trov/0.1#TRPAttributeType">TRPAttributeType</a>
             <sup class="type-c" title="class">c</sup>
          </dd>
          <dt>is in range of</dt>
@@ -954,6 +1044,24 @@ This section provides details for each class and property defined by Transparent
             <a href="#https://w3id.org/trace/trov/0.1#hasPerformanceAttribute"
                title="https://w3id.org/trace/trov/0.1#hasPerformanceAttribute">hasPerformanceAttribute</a>
             <sup class="type-op" title="object property">op</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#TRPAttributeType">
+      <h3>TRPAttributeType<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#TRPAttributeType</p>
+      <div class="comment">
+         <span class="markdown">The superclass of the performance attribute types a TRS defines itself. Retained in 0.1 for compatibility with existing TROs. To be removed in 0.2.</span>
+      </div>
+      <dl class="description">
+         <dt>has super-classes</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#TRPAttribute" title="https://w3id.org/trace/trov/0.1#TRPAttribute">TRPAttribute</a>
+            <sup class="type-c" title="class">c</sup>
          </dd>
       </dl>
    </div>
@@ -1023,6 +1131,8 @@ This section provides details for each class and property defined by Transparent
                title="https://w3id.org/trace/trov/0.1#CanRecordSoftwareEnvironment">CanRecordSoftwareEnvironment</a>
             <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/trace/trov/0.1#CanRequireInputDataLocalBeforeRun"
                title="https://w3id.org/trace/trov/0.1#CanRequireInputDataLocalBeforeRun">CanRequireInputDataLocalBeforeRun</a>
+            <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/trace/trov/0.1#TRSCapabilityType"
+               title="https://w3id.org/trace/trov/0.1#TRSCapabilityType">TRSCapabilityType</a>
             <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/trace/trov/0.1#TRSPolicy" title="https://w3id.org/trace/trov/0.1#TRSPolicy">TRSPolicy</a>
             <sup class="type-c" title="class">c</sup>
          </dd>
@@ -1030,6 +1140,24 @@ This section provides details for each class and property defined by Transparent
          <dd>
             <a href="#https://w3id.org/trace/trov/0.1#hasCapability" title="https://w3id.org/trace/trov/0.1#hasCapability">hasCapability</a>
             <sup class="type-op" title="object property">op</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#TRSCapabilityType">
+      <h3>TRSCapabilityType<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#TRSCapabilityType</p>
+      <div class="comment">
+         <span class="markdown">The superclass of the capability types a TRS defines itself. Retained in 0.1 for compatibility with existing TROs. To be removed in 0.2.</span>
+      </div>
+      <dl class="description">
+         <dt>has super-classes</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#TRSCapability" title="https://w3id.org/trace/trov/0.1#TRSCapability">TRSCapability</a>
+            <sup class="type-c" title="class">c</sup>
          </dd>
       </dl>
    </div>
@@ -1097,11 +1225,13 @@ This section provides details for each class and property defined by Transparent
          <dd>
             <a href="#https://w3id.org/trace/trov/0.1#accessedArrangement"
                title="https://w3id.org/trace/trov/0.1#accessedArrangement">accessedArrangement</a>
-            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#contributedToArrangement"
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#command" title="https://w3id.org/trace/trov/0.1#command">command</a>
+            <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/trace/trov/0.1#contributedToArrangement"
                title="https://w3id.org/trace/trov/0.1#contributedToArrangement">contributedToArrangement</a>
             <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#endedAtTime" title="https://w3id.org/trace/trov/0.1#endedAtTime">endedAtTime</a>
             <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/trace/trov/0.1#hasPerformanceAttribute"
                title="https://w3id.org/trace/trov/0.1#hasPerformanceAttribute">hasPerformanceAttribute</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#procedure" title="https://w3id.org/trace/trov/0.1#procedure">procedure</a>
             <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#startedAtTime" title="https://w3id.org/trace/trov/0.1#startedAtTime">startedAtTime</a>
             <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/trace/trov/0.1#wasConductedBy" title="https://w3id.org/trace/trov/0.1#wasConductedBy">wasConductedBy</a>
             <sup class="type-op" title="object property">op</sup>
@@ -1134,8 +1264,12 @@ This section provides details for each class and property defined by Transparent
          <dd>
             <a href="https://w3id.org/trace/trov/0.1#customTerm"
                target="_blank"
-               title="https://w3id.org/trace/trov/0.1#customTerm">customTerm</a>, <a href="#https://w3id.org/trace/trov/0.1#hasCapability" title="https://w3id.org/trace/trov/0.1#hasCapability">hasCapability</a>
-            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#publicKey" title="https://w3id.org/trace/trov/0.1#publicKey">publicKey</a>
+               title="https://w3id.org/trace/trov/0.1#customTerm">customTerm</a>, <a href="#https://w3id.org/trace/trov/0.1#disclaimer" title="https://w3id.org/trace/trov/0.1#disclaimer">disclaimer</a>
+            <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/trace/trov/0.1#hasCapability" title="https://w3id.org/trace/trov/0.1#hasCapability">hasCapability</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#hasOperatingProcedure"
+               title="https://w3id.org/trace/trov/0.1#hasOperatingProcedure">hasOperatingProcedure</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/trace/trov/0.1#limitation" title="https://w3id.org/trace/trov/0.1#limitation">limitation</a>
+            <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/trace/trov/0.1#publicKey" title="https://w3id.org/trace/trov/0.1#publicKey">publicKey</a>
             <sup class="type-dp" title="data property">dp</sup>
          </dd>
          <dt>is in range of</dt>
@@ -1152,6 +1286,9 @@ This section provides details for each class and property defined by Transparent
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#accessedArrangement"
             title="https://w3id.org/trace/trov/0.1#accessedArrangement">accessedArrangement</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#arrangement" title="https://w3id.org/trace/trov/0.1#arrangement">arrangement</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#artifact" title="https://w3id.org/trace/trov/0.1#artifact">artifact</a>
@@ -1183,11 +1320,21 @@ This section provides details for each class and property defined by Transparent
          <a href="#https://w3id.org/trace/trov/0.1#hasFingerprint" title="https://w3id.org/trace/trov/0.1#hasFingerprint">hasFingerprint</a>
       </li>
       <li>
+         <a href="#https://w3id.org/trace/trov/0.1#hasOperatingProcedure"
+            title="https://w3id.org/trace/trov/0.1#hasOperatingProcedure">hasOperatingProcedure</a>
+      </li>
+      <li>
          <a href="#https://w3id.org/trace/trov/0.1#hasPerformance" title="https://w3id.org/trace/trov/0.1#hasPerformance">hasPerformance</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#hasPerformanceAttribute"
             title="https://w3id.org/trace/trov/0.1#hasPerformanceAttribute">hasPerformanceAttribute</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#procedure" title="https://w3id.org/trace/trov/0.1#procedure">procedure</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#signingMechanism" title="https://w3id.org/trace/trov/0.1#signingMechanism">signingMechanism</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#wasAssembledBy" title="https://w3id.org/trace/trov/0.1#wasAssembledBy">wasAssembledBy</a>
@@ -1207,7 +1354,7 @@ This section provides details for each class and property defined by Transparent
       <p>
          <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#accessedArrangement</p>
       <div class="comment">
-         <span class="markdown">Links a TRP to an arrangement it read from.</span>
+         <span class="markdown">Links a TRP to a binding of an arrangement it read from.</span>
       </div>
       <div class="description">
          <dl>
@@ -1215,6 +1362,33 @@ This section provides details for each class and property defined by Transparent
             <dd>
                <a href="#https://w3id.org/trace/trov/0.1#TrustedResearchPerformance"
                   title="https://w3id.org/trace/trov/0.1#TrustedResearchPerformance">TrustedResearchPerformance</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#ArrangementBinding"
+                  title="https://w3id.org/trace/trov/0.1#ArrangementBinding">ArrangementBinding</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#arrangement">
+      <h3>arrangement<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#arrangement</p>
+      <div class="comment">
+         <span class="markdown">Links a binding to the arrangement it binds.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#ArrangementBinding"
+                  title="https://w3id.org/trace/trov/0.1#ArrangementBinding">ArrangementBinding</a>
                <sup class="type-c" title="class">c</sup>
             </dd>
             <dt>has range</dt>
@@ -1259,7 +1433,7 @@ This section provides details for each class and property defined by Transparent
       <p>
          <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#contributedToArrangement</p>
       <div class="comment">
-         <span class="markdown">Links a TRP to an arrangement it wrote to.</span>
+         <span class="markdown">Links a TRP to a binding of an arrangement it wrote to.</span>
       </div>
       <div class="description">
          <dl>
@@ -1271,8 +1445,8 @@ This section provides details for each class and property defined by Transparent
             </dd>
             <dt>has range</dt>
             <dd>
-               <a href="#https://w3id.org/trace/trov/0.1#ArtifactArrangement"
-                  title="https://w3id.org/trace/trov/0.1#ArtifactArrangement">ArtifactArrangement</a>
+               <a href="#https://w3id.org/trace/trov/0.1#ArrangementBinding"
+                  title="https://w3id.org/trace/trov/0.1#ArrangementBinding">ArrangementBinding</a>
                <sup class="type-c" title="class">c</sup>
             </dd>
          </dl>
@@ -1463,6 +1637,33 @@ This section provides details for each class and property defined by Transparent
          </dl>
       </div>
    </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#hasOperatingProcedure">
+      <h3>hasOperatingProcedure<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#hasOperatingProcedure</p>
+      <div class="comment">
+         <span class="markdown">Links a TRS to an operating procedure it declares.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#TrustedResearchSystem"
+                  title="https://w3id.org/trace/trov/0.1#TrustedResearchSystem">TrustedResearchSystem</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#OperatingProcedure"
+                  title="https://w3id.org/trace/trov/0.1#OperatingProcedure">OperatingProcedure</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
    <div class="entity" id="https://w3id.org/trace/trov/0.1#hasPerformance">
       <h3>hasPerformance<sup class="type-op" title="object property">op</sup>
          <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
@@ -1511,6 +1712,59 @@ This section provides details for each class and property defined by Transparent
             <dt>has range</dt>
             <dd>
                <a href="#https://w3id.org/trace/trov/0.1#TRPAttribute" title="https://w3id.org/trace/trov/0.1#TRPAttribute">TRPAttribute</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#procedure">
+      <h3>procedure<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#procedure</p>
+      <div class="comment">
+         <span class="markdown">Links a TRP to the operating procedure it followed.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#TrustedResearchPerformance"
+                  title="https://w3id.org/trace/trov/0.1#TrustedResearchPerformance">TrustedResearchPerformance</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#OperatingProcedure"
+                  title="https://w3id.org/trace/trov/0.1#OperatingProcedure">OperatingProcedure</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#signingMechanism">
+      <h3>signingMechanism<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#signingMechanism</p>
+      <div class="comment">
+         <span class="markdown">The mechanism employed to sign the TRO declaration.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#TransparentResearchObject"
+                  title="https://w3id.org/trace/trov/0.1#TransparentResearchObject">TransparentResearchObject</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#SigningMechanism" title="https://w3id.org/trace/trov/0.1#SigningMechanism">SigningMechanism</a>
                <sup class="type-c" title="class">c</sup>
             </dd>
          </dl>
@@ -1601,13 +1855,28 @@ This section provides details for each class and property defined by Transparent
    <h3 id="dataproperties-headline" class="list">Data Properties</h3>
    <ul class="hlist">
       <li>
+         <a href="#https://w3id.org/trace/trov/0.1#boundTo" title="https://w3id.org/trace/trov/0.1#boundTo">boundTo</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#command" title="https://w3id.org/trace/trov/0.1#command">command</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#disclaimer" title="https://w3id.org/trace/trov/0.1#disclaimer">disclaimer</a>
+      </li>
+      <li>
          <a href="#https://w3id.org/trace/trov/0.1#endedAtTime" title="https://w3id.org/trace/trov/0.1#endedAtTime">endedAtTime</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#hashAlgorithm" title="https://w3id.org/trace/trov/0.1#hashAlgorithm">hashAlgorithm</a>
       </li>
       <li>
+         <a href="#https://w3id.org/trace/trov/0.1#hashKeyId" title="https://w3id.org/trace/trov/0.1#hashKeyId">hashKeyId</a>
+      </li>
+      <li>
          <a href="#https://w3id.org/trace/trov/0.1#hashValue" title="https://w3id.org/trace/trov/0.1#hashValue">hashValue</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#limitation" title="https://w3id.org/trace/trov/0.1#limitation">limitation</a>
       </li>
       <li>
          <a href="#https://w3id.org/trace/trov/0.1#mimeType" title="https://w3id.org/trace/trov/0.1#mimeType">mimeType</a>
@@ -1626,6 +1895,87 @@ This section provides details for each class and property defined by Transparent
             title="https://w3id.org/trace/trov/0.1#vocabularyVersion">vocabularyVersion</a>
       </li>
    </ul>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#boundTo">
+      <h3>boundTo<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#boundTo</p>
+      <div class="comment">
+         <span class="markdown">Where the arrangement was accessible to the TRP. Relative paths in the arrangement resolve against it.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#ArrangementBinding"
+                  title="https://w3id.org/trace/trov/0.1#ArrangementBinding">ArrangementBinding</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2000/01/rdf-schema#Literal"
+                  target="_blank"
+                  title="http://www.w3.org/2000/01/rdf-schema#Literal">literal</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#command">
+      <h3>command<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#command</p>
+      <div class="comment">
+         <span class="markdown">The command line the TRP ran, as one string.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#TrustedResearchPerformance"
+                  title="https://w3id.org/trace/trov/0.1#TrustedResearchPerformance">TrustedResearchPerformance</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2000/01/rdf-schema#Literal"
+                  target="_blank"
+                  title="http://www.w3.org/2000/01/rdf-schema#Literal">literal</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#disclaimer">
+      <h3>disclaimer<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#disclaimer</p>
+      <div class="comment">
+         <span class="markdown">What the TRS does not claim, as one string.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#TrustedResearchSystem"
+                  title="https://w3id.org/trace/trov/0.1#TrustedResearchSystem">TrustedResearchSystem</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2000/01/rdf-schema#Literal"
+                  target="_blank"
+                  title="http://www.w3.org/2000/01/rdf-schema#Literal">literal</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
    <div class="entity" id="https://w3id.org/trace/trov/0.1#endedAtTime">
       <h3>endedAtTime<sup class="type-dp" title="data property">dp</sup>
          <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
@@ -1674,6 +2024,27 @@ This section provides details for each class and property defined by Transparent
          </dl>
       </div>
    </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#hashKeyId">
+      <h3>hashKeyId<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#hashKeyId</p>
+      <div class="comment">
+         <span class="markdown">A name for the secret key used to compute a keyed hash.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2000/01/rdf-schema#Literal"
+                  target="_blank"
+                  title="http://www.w3.org/2000/01/rdf-schema#Literal">literal</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
    <div class="entity" id="https://w3id.org/trace/trov/0.1#hashValue">
       <h3>hashValue<sup class="type-dp" title="data property">dp</sup>
          <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
@@ -1686,6 +2057,33 @@ This section provides details for each class and property defined by Transparent
       </div>
       <div class="description">
          <dl>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2000/01/rdf-schema#Literal"
+                  target="_blank"
+                  title="http://www.w3.org/2000/01/rdf-schema#Literal">literal</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#limitation">
+      <h3>limitation<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#limitation</p>
+      <div class="comment">
+         <span class="markdown">What the TRS does not enforce or record, one limitation per value.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://w3id.org/trace/trov/0.1#TrustedResearchSystem"
+                  title="https://w3id.org/trace/trov/0.1#TrustedResearchSystem">TrustedResearchSystem</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
             <dt>has range</dt>
             <dd>
                <a href="http://www.w3.org/2000/01/rdf-schema#Literal"
@@ -1828,11 +2226,58 @@ This section provides details for each class and property defined by Transparent
          </dl>
       </div>
    </div>
+</div><div xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
+   <h3 id="namedindividuals" class="list">Named Individuals</h3>
+   <ul class="hlist">
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#GPGSigning" title="https://w3id.org/trace/trov/0.1#GPGSigning">GPGSigning</a>
+      </li>
+      <li>
+         <a href="#https://w3id.org/trace/trov/0.1#X509CMSSigning" title="https://w3id.org/trace/trov/0.1#X509CMSSigning">X509CMSSigning</a>
+      </li>
+   </ul>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#GPGSigning">
+      <h3>GPGSigning<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#GPGSigning</p>
+      <div class="comment">
+         <span class="markdown">Signing with a GPG detached signature.</span>
+      </div>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#SigningMechanism" title="https://w3id.org/trace/trov/0.1#SigningMechanism">SigningMechanism</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://w3id.org/trace/trov/0.1#X509CMSSigning">
+      <h3>X509CMSSigning<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://w3id.org/trace/trov/0.1#X509CMSSigning</p>
+      <div class="comment">
+         <span class="markdown">Signing with an X.509/CMS (PKCS #7) signature.</span>
+      </div>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="#https://w3id.org/trace/trov/0.1#SigningMechanism" title="https://w3id.org/trace/trov/0.1#SigningMechanism">SigningMechanism</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
 </div><div id="legend">
 <h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 <div   class="entity">
 <sup class="type-c" title="Classes">c</sup>: Classes <br/>
 <sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
 <sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
+<sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals
 </div>
 </div>

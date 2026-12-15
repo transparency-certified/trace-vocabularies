@@ -10,7 +10,7 @@ Build and deployment hub for [TRACE](https://transparency-certified.github.io/) 
 
 | Vocabulary | Repo | Versions |
 |------------|------|----------|
-| TROV (Transparent Research Object Vocabulary) | [trov](https://github.com/transparency-certified/trov) | [0.1](https://w3id.org/trace/trov/0.1), [pre-release](https://w3id.org/trace/2023/05/trov) |
+| TROV (Transparent Research Object Vocabulary) | [trov](https://github.com/transparency-certified/trov) | [0.2](https://w3id.org/trace/trov/0.2), [0.1](https://w3id.org/trace/trov/0.1), [pre-release](https://w3id.org/trace/2023/05/trov) |
 
 ## Repository Structure
 

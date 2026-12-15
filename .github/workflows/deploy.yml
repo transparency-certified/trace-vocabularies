@@ -27,6 +27,35 @@ jobs:
           mkdir -p site
           cp index.html site/index.html
 
+      # Run Widoco to generate documentation for TROV 0.2
+      - name: Build TROV 0.2 docs
+        uses: addnab/docker-run-action@v3
+        with:
+          image: craigwillis/widoco:latest
+          options: -v ${{ github.workspace }}/trov/0.2/trov.config:/usr/local/widoco/config/config.properties -v ${{ github.workspace }}/trov/0.2/:/usr/local/widoco/in -v ${{ github.workspace }}:/usr/local/widoco/out
+          run: |
+              # Generate docs from the .ttl source
+              java -jar widoco.jar -ontFile in/trov.ttl -outFolder out/build -rewriteAll
+              # Organize output under trov/0.2/ to match the GitHub Pages URL structure
+              # Widoco puts output in doc/ when ontology IRI ends with /,
+              # directly in the output folder otherwise
+              mkdir -p out/site/trov/0.2
+              if [ -d out/build/doc ]; then
+                mv out/build/doc/* out/site/trov/0.2/
+              else
+                mv out/build/* out/site/trov/0.2/
+              fi
+              # Rename Widoco's default output files to vocabulary-specific names
+              # so the w3id.org content negotiation rules can find them
+              mv out/site/trov/0.2/index-en.html out/site/trov/0.2/index.html
+              # Override Widoco's generated abstract with our custom version
+              cp out/trov/0.2/sections/abstract-en.html out/site/trov/0.2/sections/abstract-en.html
+              mv out/site/trov/0.2/ontology.ttl out/site/trov/0.2/trov.ttl
+              mv out/site/trov/0.2/ontology.jsonld out/site/trov/0.2/trov.jsonld
+              mv out/site/trov/0.2/ontology.rdf out/site/trov/0.2/trov.rdf
+              mv out/site/trov/0.2/ontology.nt out/site/trov/0.2/trov.nt
+              rm -r out/build
+
       # Run Widoco to generate documentation for TROV 0.1
       - name: Build TROV 0.1 docs
         uses: addnab/docker-run-action@v3
@@ -86,6 +115,12 @@ jobs:
         run: |
           echo "Checking index page..."
           test -f site/index.html
+          echo "Checking TROV 0.2..."
+          test -f site/trov/0.2/index.html
+          test -f site/trov/0.2/trov.ttl
+          test -f site/trov/0.2/trov.jsonld
+          test -f site/trov/0.2/trov.rdf
+          test -f site/trov/0.2/trov.nt
           echo "Checking TROV 0.1..."
           test -f site/trov/0.1/index.html
           test -f site/trov/0.1/trov.ttl
